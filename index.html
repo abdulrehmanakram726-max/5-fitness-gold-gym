@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>5 Fitness Gold Gym — Lahore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__mark">
+      <span class="nav__mark-badge">5</span>
+      <span class="nav__mark-text">FITNESS<br><em>Gold Gym</em></span>
+    </a>
+    <nav class="nav__links">
+      <a href="#inside">Inside</a>
+      <a href="#shifts">Shifts</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a href="tel:03214848195" class="nav__call">Call the Captain</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero__media">
+    <img src="images/floor-weights.jpg" alt="Free-weights floor at 5 Fitness Gold Gym, racks of dumbbells and benches under warm light" id="heroImg">
+    <div class="hero__sweep" id="heroSweep"></div>
+  </div>
+  <div class="hero__scrim"></div>
+  <div class="hero__content">
+    <p class="eyebrow" data-reveal>Lahore · Open Daily 6AM – 1AM</p>
+    <h1 class="hero__title">
+      <span data-reveal>TRAIN LIKE</span>
+      <span data-reveal>IT'S <em>5</em> A.M.</span>
+    </h1>
+    <p class="hero__sub" data-reveal>A no-nonsense, fully-loaded floor of free weights, machines and cardio — with dedicated ladies-only hours built right into the day.</p>
+    <div class="hero__cta" data-reveal>
+      <a href="#shifts" class="btn btn--gold">See today's shift</a>
+      <a href="#inside" class="btn btn--ghost">Look inside</a>
+    </div>
+  </div>
+  <div class="hero__scrolldown" data-reveal>
+    <span></span>Scroll
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee__track">
+    <span>FREE WEIGHTS&nbsp;</span><span>·</span><span>&nbsp;CARDIO DECK&nbsp;</span><span>·</span><span>&nbsp;LADIES-ONLY HOURS&nbsp;</span><span>·</span><span>&nbsp;OPEN PAST MIDNIGHT&nbsp;</span><span>·</span>
+    <span>FREE WEIGHTS&nbsp;</span><span>·</span><span>&nbsp;CARDIO DECK&nbsp;</span><span>·</span><span>&nbsp;LADIES-ONLY HOURS&nbsp;</span><span>·</span><span>&nbsp;OPEN PAST MIDNIGHT&nbsp;</span><span>·</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about__inner">
+    <div class="about__text">
+      <p class="section-tag" data-reveal>The Floor</p>
+      <h2 data-reveal>Mirrors on every wall.<br>A rack for every lift.</h2>
+      <p class="about__body" data-reveal>Step in and you're surrounded — wall-to-wall mirrors, a squat rack and Smith machine at the centre, a full dumbbell line running past 40kg, and benches enough that you're never waiting long. It's a real, working gym: built for people who show up before the sun and after work, not for a brochure.</p>
+    </div>
+    <div class="about__facts" data-reveal>
+      <div class="fact">
+        <span class="fact__num">3</span>
+        <span class="fact__label">Shifts a day,<br>one of them ladies-only</span>
+      </div>
+      <div class="fact">
+        <span class="fact__num">19</span>
+        <span class="fact__label">Hours open,<br>6AM to 1AM</span>
+      </div>
+      <div class="fact">
+        <span class="fact__num">1</span>
+        <span class="fact__label">Floor —<br>weights, machines &amp; cardio together</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="inside">
+  <p class="section-tag" data-reveal>Inside 5 Fitness</p>
+  <h2 class="gallery__title" data-reveal>What's actually on the floor</h2>
+
+  <div class="gallery__grid">
+    <figure class="gallery__item gallery__item--wide" data-reveal>
+      <img src="images/floor-weights.jpg" alt="Wide view of the free-weights floor with racks, benches and dumbbells under the mirrored wall">
+      <figcaption><span>01</span>Free-weights floor — racks, benches &amp; the full dumbbell line</figcaption>
+    </figure>
+    <figure class="gallery__item" data-reveal>
+      <img src="images/cardio-deck.jpg" alt="Cardio deck with treadmills lined up in front of a mirrored wall">
+      <figcaption><span>02</span>Cardio deck — treadmills facing the mirror</figcaption>
+    </figure>
+    <figure class="gallery__item" data-reveal>
+      <img src="images/storefront.jpg" alt="Illuminated 5 Fitness Gold Gym signboard above the street entrance at night">
+      <figcaption><span>03</span>Street level — find us under the lit-up sign</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- SHIFT DIAL (signature) -->
+<section class="shifts" id="shifts">
+  <p class="section-tag section-tag--light" data-reveal>Today's Shifts</p>
+  <h2 class="shifts__title" data-reveal>One floor, three shifts</h2>
+  <p class="shifts__sub" data-reveal>The board runs the same seven days a week. Whichever slot you show up in, this is who the floor belongs to.</p>
+
+  <div class="shiftboard" id="shiftboard" data-reveal>
+    <div class="shiftboard__rail"><div class="shiftboard__now" id="shiftNow"></div></div>
+
+    <div class="shift" data-start="6" data-end="10">
+      <div class="shift__bulb"></div>
+      <span class="shift__time">6:00 – 10:00 AM</span>
+      <span class="shift__who">General Floor</span>
+      <span class="shift__note">Early lifts, full weights &amp; cardio</span>
+    </div>
+    <div class="shift" data-start="10" data-end="17">
+      <div class="shift__bulb"></div>
+      <span class="shift__time">10:00 AM – 5:00 PM</span>
+      <span class="shift__who">Ladies Only</span>
+      <span class="shift__note">The whole floor, just for women</span>
+    </div>
+    <div class="shift" data-start="17" data-end="25">
+      <div class="shift__bulb"></div>
+      <span class="shift__time">5:00 PM – 1:00 AM</span>
+      <span class="shift__who">General Floor</span>
+      <span class="shift__note">Evening rush through to close</span>
+    </div>
+  </div>
+  <p class="shiftboard__clock" id="liveClock"></p>
+</section>
+
+<!-- VISIT / CTA -->
+<section class="visit" id="visit">
+  <div class="visit__inner">
+    <p class="section-tag" data-reveal>Visit</p>
+    <h2 data-reveal>Bring your gloves.<br>We'll have the rack ready.</h2>
+    <p class="visit__body" data-reveal>5 Fitness Gold Gym sits right on the main road, lit up and easy to spot after dark — look for the gold sign and the row of bikes parked out front.</p>
+    <div class="visit__grid" data-reveal>
+      <div class="visit__card">
+        <span class="visit__label">Talk to the Captain</span>
+        <a href="tel:03214848195" class="visit__value">0321-4848195</a>
+      </div>
+      <div class="visit__card">
+        <span class="visit__label">Hours</span>
+        <span class="visit__value">6 AM – 1 AM, daily</span>
+      </div>
+      <div class="visit__card">
+        <span class="visit__label">Ladies Timing</span>
+        <span class="visit__value">10 AM – 5 PM</span>
+      </div>
+    </div>
+    <a href="tel:03214848195" class="btn btn--gold btn--lg" data-reveal>Call to ask about a first session</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <span class="nav__mark-badge nav__mark-badge--footer">5</span>
+    <p>FITNESS GOLD GYM — LAHORE</p>
+    <p class="footer__fine">Photos taken on the gym floor. Timings as posted at the entrance.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
